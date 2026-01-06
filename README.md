@@ -37,13 +37,13 @@ C • Java • Python • JavaScript
 DSA • OOP • OS • DBMS • CN  
 
 **Backend**  
-Spring • SpringBoot • REST APIs  
+Spring • Spring Boot • REST APIs  
 
 **Databases**  
-MySQL • PostgreSQL   
+MySQL • PostgreSQL  
 
 **Tools**  
-Git • GitHub • IntelliJ IDEA 
+Git • GitHub • IntelliJ IDEA  
 
 <p align="center">
   <img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="300"/>
@@ -51,9 +51,24 @@ Git • GitHub • IntelliJ IDEA
 
 ---
 
+## Tech Stack
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40"/><br/><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40"/><br/><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/springboot/springboot-original.svg" width="40"/><br/><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40"/><br/><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40"/><br/><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="40"/><br/><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40"/><br/><br/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40"/>
+</p>
+
+---
+
 ## Competitive Programming
 
-- Solved **DSA problems** on LeetCode & GFG  
+- Solved **DSA problems** on LeetCode & GeeksforGeeks  
 - Strong in Arrays, Trees, Graphs, Recursion, DP  
 
 <p align="center">
@@ -77,9 +92,9 @@ Git • GitHub • IntelliJ IDEA
 
 ## Connect
 
-- 💼 LinkedIn: https://www.linkedin.com/in/vansh-saini0/
+- 💼 LinkedIn: https://www.linkedin.com/in/vansh-saini0/  
 - 🧑‍💻 GitHub: https://github.com/VanshSaini1156  
-- 📧 Email: vanshsaini2418@gmail.com 
+- 📧 Email: vanshsaini2418@gmail.com  
 
 ---
 
